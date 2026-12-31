@@ -1,0 +1,75 @@
+<div class="viz-dotted-background" id="sy-stage">
+  <section id="sy-phone" aria-label="拾音音乐播放器" lang="zh-CN">
+    <div id="sy-atmos" aria-hidden="true"></div>
+    <div id="sy-main">
+      <div id="sy-body"></div>
+      <footer id="sy-foot">
+        <div id="sy-mini" class="sy-glass"></div>
+        <nav id="sy-tabs" aria-label="主导航"></nav>
+      </footer>
+    </div>
+    <div id="sy-player" class="">
+      <header class="sy-phead">
+        <button class="sy-round" aria-label="收起播放器" data-a="back"><i data-i="ChevronDown"></i></button>
+        <div class="sy-word"><i data-i="Logo"></i>拾音</div>
+        <button class="sy-round" data-a="more" aria-label="更多选项"><i data-i="Ellipsis"></i></button>
+      </header>
+      <div id="sy-panorama" aria-hidden="true"></div>
+      <div id="sy-art-zone">
+        <button id="sy-cover" data-a="lyric" aria-label="查看歌词"></button>
+        <div id="sy-lyrics" hidden></div>
+      </div>
+      <button id="sy-verse" data-a="lyric"></button>
+      <section id="sy-stack" aria-label="播放队列" hidden></section>
+      <section id="sy-desk" class="sy-glass" aria-label="播放控制">
+        <div class="sy-info">
+          <div id="sy-info-text" aria-live="polite"></div>
+          <button data-a="toList" class="sy-add" aria-label="添加到歌单"><i data-i="Plus"></i></button>
+          <button class="sy-heart" data-a="heart" aria-label="收藏"></button>
+        </div>
+        <div class="sy-timebox">
+          <div class="sy-meter">
+            <div id="sy-wave"></div>
+            <input id="sy-seek" aria-label="播放进度" type="range" step="0.1" min="0" max="224" value="84">
+          </div>
+          <div class="sy-time"><span id="sy-past"></span><span id="sy-total"></span></div>
+        </div>
+        <div id="sy-controls">
+          <button data-a="mode" aria-label="列表循环"></button>
+          <button data-a="prev" aria-label="上一首"><i data-i="Prev"></i></button>
+          <button class="sy-go" data-a="play" aria-label="播放"></button>
+          <button data-a="next" aria-label="下一首"><i data-i="Next"></i></button>
+          <button data-a="queue" aria-label="播放队列"><i data-i="ListMusic"></i></button>
+        </div>
+        <div class="sy-tools">
+          <button class="sy-device" data-a="source" aria-label="切换音源"></button>
+          <button data-a="quality" aria-label="调节音质"><i data-i="Fidelity"></i></button>
+          <button data-a="style" aria-label="更换播放器样式"><i data-i="Styles"></i></button>
+          <button data-a="download" aria-label="下载"><span class="sy-get">下载</span></button>
+        </div>
+      </section>
+    </div>
+    <div id="sy-status" aria-hidden="true"><strong>10:08</strong><div><i data-i="Reception"></i><i data-i="Wifi"></i><i data-i="Battery"></i></div></div>
+    <div id="sy-handle" aria-hidden="true"></div>
+    <div id="sy-modal" hidden>
+      <button data-a="close" class="sy-dim" aria-label="关闭"></button>
+      <section id="sy-sheet" role="dialog" aria-modal="true" aria-label="更多"></section>
+    </div>
+    <section id="sy-immersive" hidden aria-label="沉浸式歌词">
+      <div class="sy-sign" aria-hidden="true"><i data-i="Logo"></i>拾音</div>
+      <button data-a="leave" aria-label="退出全屏，返回浮光"><i data-i="Minimize2"></i>退出全屏</button>
+      <canvas id="sy-wash" width="300" height="156" aria-hidden="true"></canvas>
+      <canvas id="sy-grain" aria-hidden="true"></canvas>
+      <canvas id="sy-space" aria-hidden="true"></canvas>
+      <canvas id="sy-glints" aria-hidden="true"></canvas>
+      <div id="sy-poem" aria-live="polite" aria-atomic="true"></div>
+      <div id="sy-upcoming" aria-label="下一句"></div>
+      <div id="sy-transport"><div id="sy-now"></div><button data-a="play" aria-label="播放"></button></div>
+    </section>
+    <input type="file" id="sy-scan-dir" webkitdirectory multiple hidden>
+    <input type="file" id="sy-scan-files" accept="audio/*,.lrc,.flac,.m4a,.ogg,.opus" multiple hidden>
+    <input type="file" id="sy-songfile" accept="text/plain,.txt,.json,.csv" hidden>
+    <input type="file" id="sy-file" accept=".js,.json,application/json,text/javascript" hidden>
+    <div id="sy-notice" role="status" aria-live="polite"></div>
+  </section>
+</div>

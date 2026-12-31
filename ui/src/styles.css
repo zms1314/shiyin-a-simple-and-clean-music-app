@@ -1,0 +1,42 @@
+#sy-phone #sy-panorama{position:absolute;inset:0 0 calc(var(--desk)*.79);z-index:-1;overflow:hidden;pointer-events:none;mask-image:linear-gradient(#000 67%,transparent);transition:opacity .5s}
+#sy-phone #sy-panorama .sy-pic{position:absolute;top:0;left:50%;height:100%;aspect-ratio:1;transform:translateX(-50%)}
+#sy-phone #sy-panorama:after{content:"";position:absolute;inset:0;background:linear-gradient(#091215a8 0%,transparent 35%,transparent 60%,#061427aa 85%)}
+#sy-phone .sy-stacked #sy-panorama,#sy-phone .sy-reading #sy-panorama{opacity:0}
+#sy-phone [data-look="1"] #sy-cover{width:100%;height:100%;aspect-ratio:auto;box-shadow:none;overflow:hidden}
+#sy-phone [data-look="1"] #sy-cover .sy-record-art{opacity:0}
+#sy-phone [data-look="1"]:not(.sy-reading,.sy-stacked) :is(.sy-phead,#sy-verse),#sy-phone:has([data-look="1"].sy-open:not(.sy-reading,.sy-stacked)) #sy-status{color:white;text-shadow:0 1px 8px #071323}
+#sy-phone [data-look="1"]:not(.sy-reading,.sy-stacked) .sy-round{background:#111d2a66;border:1px solid #ffffff55}
+#sy-phone [data-look="1"]:not(.sy-reading,.sy-stacked) .sy-word svg{color:white}
+#sy-phone #sy-player[data-look="1"]:not(.sy-reading,.sy-stacked) #sy-verse{font-size:4.8cqw;font-family:STSong,"Songti SC",serif;text-align:left;justify-content:flex-start;padding:0 5%;font-weight:600;letter-spacing:.09em}
+#sy-phone #sy-player[data-look="1"]:not(.sy-reading,.sy-stacked) #sy-desk{border-radius:31px 31px 19px 19px}
+#sy-phone .sy-lyrics-line{font-size:14px}
+@container(max-height:770px){
+ #sy-phone .sy-daily{margin-top:4px}
+ #sy-phone .sy-daily+.sy-group,#sy-phone .sy-albums+.sy-group{margin:5px 0 0}
+ #sy-phone .sy-head{height:54px}
+ #sy-phone .sy-favorites{gap:12px;margin:5px 0 12px}
+ #sy-phone .sy-me-options button{height:55px}
+ #sy-phone .sy-me-options{gap:9px}
+ #sy-phone .sy-feature{height:clamp(132px,calc(100cqh - 64cqw - 374px),172px)}
+ #sy-phone .sy-row{min-height:52px}
+}
+@container(max-height:705px){
+ #sy-phone .sy-daily~.sy-row:last-child{display:none}
+ #sy-phone .sy-favorites button{aspect-ratio:1}
+ #sy-phone .sy-favorites button>span{width:40px;height:40px;--sz:24px}
+ #sy-phone .sy-me-options button{height:50px}
+ #sy-phone .sy-looks .sy-example{aspect-ratio:1.45}
+}
+@container(max-width:350px){
+ #sy-phone #sy-tabs button{font-size:13px;gap:5px}
+ #sy-phone #sy-info-text h1{font-size:20px}
+ #sy-phone .sy-favorites button{padding:14px}
+ #sy-phone .sy-info .sy-add{--sz:22px}
+ #sy-phone .sy-info .sy-heart{--sz:22px}
+ #sy-phone .sy-device{max-width:110px;white-space:nowrap;overflow:hidden}
+}
+#sy-phone .sy-device{max-width:48%;overflow:hidden;text-overflow:ellipsis}
+#sy-phone .sy-device span{min-width:0;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+#sy-phone .sy-glass .sy-txt small{color:var(--dim)}
+#sy-phone .sy-item.sy-addrow .sy-txt{max-width:70%}
+#sy-phone .sy-phead{z-index:3}
