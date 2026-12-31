@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="100dp">
+    <ImageView android:id="@+id/glass" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:scaleType="centerCrop"
+        android:background="@drawable/compact_shape" android:clipToOutline="true"
+        android:tint="#8723203E" android:tintMode="src_atop" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="8dp"
+        android:paddingTop="10dp" android:paddingBottom="9dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:orientation="vertical" android:paddingEnd="4dp">
+                <TextView android:id="@+id/song" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:singleLine="true" android:ellipsize="end"
+                    android:textColor="#FFFFFF" android:textSize="17sp" android:includeFontPadding="false"
+                    android:fontFamily="sans-serif-medium" />
+                <TextView android:id="@+id/singer" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:singleLine="true" android:ellipsize="end"
+                    android:layout_marginTop="4dp" android:textColor="#DEFFFFFF" android:textSize="13sp"
+                    android:includeFontPadding="false" />
+            </LinearLayout>
+            <ImageView android:id="@+id/previous" android:layout_width="42dp" android:layout_height="48dp"
+                android:src="@drawable/step_next" android:scaleX="-1" android:contentDescription="上一首"
+                android:padding="9dp" />
+            <ImageView android:id="@+id/toggle" android:layout_width="44dp" android:layout_height="44dp"
+                android:background="@drawable/play_disc" android:tint="#463451" android:padding="8dp" />
+            <ImageView android:id="@+id/next" android:layout_width="42dp" android:layout_height="48dp"
+                android:src="@drawable/step_next" android:contentDescription="下一首" android:padding="9dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="24dp"
+            android:orientation="horizontal" android:gravity="center_vertical" android:paddingEnd="8dp">
+            <TextView android:id="@+id/elapsed" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#E6FFFFFF" android:textSize="11sp" android:fontFeatureSettings="tnum" />
+            <ProgressBar android:id="@+id/played" style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="4dp"
+                android:layout_marginStart="10dp" android:layout_marginEnd="10dp" android:indeterminate="false"
+                android:progressTint="@null" android:progressBackgroundTint="@null"
+                android:progressDrawable="@drawable/notification_progress" />
+            <TextView android:id="@+id/total" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#E6FFFFFF" android:textSize="11sp" android:fontFeatureSettings="tnum" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

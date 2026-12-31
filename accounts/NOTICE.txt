@@ -1,0 +1,10 @@
+拾音 Android 1.0 · 平台账号与播放
+
+本版本修改并集成了 whycfawa/folia-android 的部分源码，遵循 GNU Affero General Public License v3.0。完整许可证见安装包 assets/account-AGPL-3.0.txt，源码目录下为 AGPL-3.0.txt。
+上游 https://github.com/whycfawa/folia-android/tree/384a217d62ffe736b513978547838f441247e83d/src/nativeBridge
+原项目 https://github.com/chthollyphile/folia-major
+QQ 音乐使用 api/qq-native-login.js、api/qq-mqtt.js、api/qq-login-qr.js 和 api/qq.js，适配 QQ 音乐 App 的账号类型、长数字 ID 和登录进度。构建适配见 qq-adapter.cjs。
+修改日期 2026-12-27。拾音打包扫码、个人资料、歌单读取与按账号权限请求播放地址所需代码，移除诊断记录与外部二维码生成回退，以独立的本机 WebView 和 Android 网络、存储适配层运行。播放适配见 playback-adapter.cjs 和 platforms.mjs，未引入领取会员或平台歌单写入功能。
+上游致谢 MakcRe/KuGouMusicApi、yakult-green-tea/qq-music-api、NeteaseCloudMusicApiEnhanced/api-enhanced。
+二维码生成使用 qrcode 1.5.4 与 dijkstrajs 1.0.3，授权见 qrcode-LICENSE.txt 和 dijkstra-LICENSE.txt。上游随附 crypto-es，原有许可见 folia-accounts.js 和 crypto-LICENSE.txt。安装包内这些文件均带有 account- 前缀。
+音乐服务与内容的权利归各平台和权利人所有。

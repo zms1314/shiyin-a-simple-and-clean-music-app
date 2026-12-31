@@ -1,0 +1,13 @@
+<resources>
+    <color name="launch_surface">#FCE7F4</color>
+    <style name="PlayerBase" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/launch_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:colorAccent">#8ADCEA</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="Player" parent="PlayerBase"/>
+</resources>
