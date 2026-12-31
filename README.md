@@ -8,9 +8,15 @@
 
 [开始使用](#开始使用)　·　[从源码构建](docs/BUILD.md)　·　[第三方组件](THIRD_PARTY_NOTICES.md)
 
-<img src="docs/images/phone.png" width="34%" alt="拾音的封面播放器，显示歌词、歌曲进度和播放控件">
+<img src="docs/images/phone.png" width="34%">
 &nbsp;&nbsp;
-<img src="docs/images/phone-vinyl.png" width="34%" alt="切换到黑胶播放样式后的同一首示例歌曲">
+<img src="docs/images/phone-vinyl.png" width="34%">
+
+<br><br>
+
+<img src="docs/images/phone-3.png" width="34%">
+&nbsp;&nbsp;
+<img src="docs/images/phone-4.png" width="34%">
 
 </div>
 
